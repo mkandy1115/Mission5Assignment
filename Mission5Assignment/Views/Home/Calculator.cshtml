@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Tutoring Cost Calculator";
+}
+
+<h1>@ViewData["Title"]</h1>
+
+<form>
+    <div class="mb-3">
+        <label for="hours" class="form-label">Enter number of hours needed:</label>
+        <input type="number" class="form-control" id="hours" min="0" step="0.1" />
+        <div class="text-danger mt-1" id="errorMsg"></div>
+    </div>
+
+    <!-- Non-editable rate box -->
+    <div class="mb-3">
+        <label for="rate" class="form-label">Charge per hour ($):</label>
+        <input type="text" class="form-control" id="rate" value="50" readonly />
+    </div>
+
+    <button type="button" class="btn btn-primary" id="calculateBtn">Calculate Total</button>
+
+    <!-- Total Box, Non-editable -->
+    <div class="mb-3 mt-3">
+        <label for="total" class="form-label">Total Charge:</label>
+        <input type="text" class="form-control" id="total" readonly />
+    </div>
+
+</form>
+
+
+@* scripts *@
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="/js/calculator.js"></script>
